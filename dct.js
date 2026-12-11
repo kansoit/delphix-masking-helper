@@ -326,7 +326,10 @@ async function saveAlgorithm(cfg, { name, className, config, description, existi
         + 'Data Control Tower. Bring it down again first.', 0);
     }
     if (current.framework_id !== frameworkId) {
-      throw new DctError(`Data Control Tower already has an algorithm called "${target}" on another framework.`, 409);
+      const err = new DctError(`Data Control Tower already has an algorithm called "${target}" on another framework.`, 409);
+      err.code = 'framework-changed';
+      err.conflicts = [{ name: target, from: current.framework_name ?? null, to: frameworkName, usedBy: [] }];
+      throw err;
     }
     const renamed = name !== current.name;
     // Nothing to change is nothing to send — and, for a Checkdigit, the only way through: DCT
@@ -438,6 +441,18 @@ async function deleteDomain(cfg, name) {
   const current = await getDomain(cfg, name);
   return write(cfg, 'DELETE', `/data-classes/${current.id}`);
 }
+
+/** Deletes an algorithm of the user's by the name it has here; a built-in is never one. */
+async function deleteAlgorithm(cfg, name) {
+  const target = (await algorithmIndex(cfg)).user.find((a) => a.name === name);
+  if (!target) throw new DctError(`Data Control Tower has no algorithm "${name}".`, 404);
+  return write(cfg, 'DELETE', `/algorithms/${target.id}`);
+}
+const deleteClassifier = (cfg, id) => write(cfg, 'DELETE', `/classifiers/${encodeURIComponent(id)}`);
+const deleteProfileSet = (cfg, id) => write(cfg, 'DELETE', `/discovery-policies/${encodeURIComponent(id)}`);
+
+/** Not read from DCT: null says "not checked" rather than "no job uses it". */
+const listProfileJobs = async () => null;
 
 // ── Uploads ───────────────────────────────────────────────────────────────────
 
@@ -628,6 +643,7 @@ module.exports = {
   DctError, apiRoot, probe, list, waitForJob,
   frameworks, listAlgorithms, getAlgorithm, saveAlgorithm,
   listDomains, getDomain, saveDomain, deleteDomain,
+  deleteAlgorithm, deleteClassifier, deleteProfileSet, listProfileJobs,
   classifierFrameworks, listClassifiers, getClassifier, saveClassifier,
   listProfileSets, getProfileSet, saveProfileSet,
   uploadFile, uploadedFiles, classifierFiles, lookupFile,

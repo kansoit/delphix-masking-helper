@@ -367,6 +367,27 @@ async function deleteDomain(cfg, name) {
   return auth(cfg, 'DELETE', `/domains/${encodeURIComponent(name)}`);
 }
 
+// Deletes. The engine refuses one that something still uses (a data class an inventory column has,
+// a policy a profiling job runs); the error says so and the caller reports it.
+
+const deleteAlgorithm = async (cfg, name) =>
+  waitForTask(cfg, await auth(cfg, 'DELETE', `/algorithms/${encodeURIComponent(name)}`));
+const deleteClassifier = (cfg, id) => auth(cfg, 'DELETE', `/classifiers/${encodeURIComponent(id)}`);
+const deleteProfileSet = (cfg, id) => auth(cfg, 'DELETE', `/profile-sets/${encodeURIComponent(id)}`);
+
+/** The profiling jobs, with the policy each one runs: what a policy is still used by. */
+async function listProfileJobs(cfg) {
+  const out = [];
+  for (let page = 1; ; page++) {
+    const data = await auth(cfg, 'GET', `/profile-jobs?page_size=500&page_number=${page}`);
+    const list = data?.responseList ?? [];
+    out.push(...list.map((j) => ({ name: j.jobName, profileSetId: j.profileSetId })));
+    const total = data?._pageInfo?.total ?? out.length;
+    if (list.length === 0 || out.length >= total) break;
+  }
+  return out;
+}
+
 // Schemes the runner resolves by itself: a path on this machine, and the plugin's own
 // jar entries. Anything else is held by the engine.
 const LOCAL_FILE_SCHEMES = new Set(['file', 'jar']);
@@ -463,10 +484,28 @@ async function saveAlgorithm(cfg, { name, className, config, description, existi
       }
     }
     const path = `/algorithms/${encodeURIComponent(existingName)}`;
-    // The engine rejects a changed algorithmName on update ("Cannot update 'algorithmName'
-    // field"), so the payload always carries the name it already has there.
-    const task = await waitForTask(cfg, await auth(cfg, 'PUT', path, { ...payload, algorithmName: existingName }));
-    return { mode: 'updated', name: existingName, task, renamed: name !== existingName };
+    try {
+      // The engine rejects a changed algorithmName on update ("Cannot update 'algorithmName'
+      // field"), so the payload always carries the name it already has there.
+      const task = await waitForTask(cfg, await auth(cfg, 'PUT', path, { ...payload, algorithmName: existingName }));
+      return { mode: 'updated', name: existingName, task, renamed: name !== existingName };
+    } catch (err) {
+      // Deleted on the engine since it was linked: create it again, under the name it had. A 404
+      // can also be about an algorithm this one references, so the engine is asked which.
+      const gone = err.status === 404
+        && await getAlgorithm(cfg, existingName).then(() => false, (e) => e.status === 404);
+      if (gone) {
+        const task = await waitForTask(cfg, await auth(cfg, 'POST', '/algorithms', { ...payload, algorithmName: existingName }));
+        return { mode: 'created', name: existingName, task, renamed: name !== existingName };
+      }
+      // "Cannot update 'frameworkId' field": the push checks for this before sending anything
+      // (see checkFrameworks in server.js); this is the last guard, with the same code.
+      if (/frameworkId/i.test(err.message)) {
+        err.code = 'framework-changed';
+        err.conflicts = [{ name: existingName, from: null, to: frameworkName, usedBy: [] }];
+      }
+      throw err;
+    }
   }
   return { mode: 'created', name, task: await waitForTask(cfg, await auth(cfg, 'POST', '/algorithms', payload)) };
 }
@@ -773,6 +812,7 @@ const ENGINE = {
   listDomains, getDomain, saveDomain, deleteDomain,
   classifierFrameworks, listClassifiers, getClassifier, saveClassifier,
   listProfileSets, getProfileSet, saveProfileSet,
+  deleteAlgorithm, deleteClassifier, deleteProfileSet, listProfileJobs,
   uploadFile, uploadedFiles, classifierFiles, lookupFile,
 };
 

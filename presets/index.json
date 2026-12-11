@@ -3,8 +3,8 @@
   "presets": [
     {
       "id": "argentina-ley-25326",
-      "version": 4,
-      "versionDate": "2026-10-12",
+      "version": 5,
+      "versionDate": "2026-12-03",
       "region": "south-america",
       "country": "AR",
       "name": {
@@ -18,7 +18,7 @@
         "es": "Descubre y enmascara datos personales argentinos conforme a la Ley 25.326: identificadores directos (DNI, CUIT y CUIL con dígito verificador válido, CBU y CVU con dígitos verificadores válidos, nombres, contacto, domicilio, razón social), cuasi-identificadores (fecha de nacimiento, localidad, partido, código postal), los datos sensibles de los artículos 2 y 7 — origen racial y étnico, política, convicciones religiosas, filosóficas o morales, afiliación sindical, salud, vida sexual —, y además datos genéticos y biométricos, identidad de género, víctimas de violencia de género, datos financieros (situación en la Central de Deudores del BCRA, prestaciones sociales) y antecedentes penales."
       },
       "profileSet": {
-        "name": "AR - Ley 25.326 - v4"
+        "name": "AR - Ley 25.326 - v5"
       },
       "packs": {
         "essential": {
@@ -30,7 +30,7 @@
         "extended": {
           "classifiers": 150,
           "domains": 84,
-          "algorithms": 129,
+          "algorithms": 130,
           "files": 70
         }
       },
@@ -42,8 +42,8 @@
       "files": [
         {
           "path": "preset.json",
-          "size": 311270,
-          "sha256": "5c375b1c2f752bd5ffe6932b2788f508f33235b4f8ac4d198eadedb43a66f25b"
+          "size": 312039,
+          "sha256": "e0390ceab8526c2f93e14cfd6c4d69a3b095e30d01fa70344b7770a6489a19cb"
         },
         {
           "path": "files/ar-antecedentes.txt",
@@ -397,18 +397,18 @@
         },
         {
           "path": "doc.en.pdf",
-          "size": 6000707,
-          "sha256": "0a94e956c0bd66e90351cbbb31a461a68d1a3162f23fe87600683f17007a6403"
+          "size": 6018383,
+          "sha256": "521c8c4c045fdc7624ed83ab39322e4fd37f5c62c562f4dfbdcfee3537a3a1fb"
         },
         {
           "path": "doc.pt-BR.pdf",
-          "size": 6027696,
-          "sha256": "9c92af41a9ee4b4885f3f1790594978a187f865fe92113ec03e3e54d43308d98"
+          "size": 6043698,
+          "sha256": "19a2199a2543bb040133f895445fc9165fa13ea3232aaa259c6d7c49450b7fc9"
         },
         {
           "path": "doc.es.pdf",
-          "size": 6033780,
-          "sha256": "b505f922949973b10d711253887d30312e4ba87fbdf2affde4586f9e8991c184"
+          "size": 6049215,
+          "sha256": "b2dffd10c6b00e896bfcf5ce886fd19bc234a9a53aa2681aaaf0ee67d5de54f9"
         }
       ]
     },
@@ -2228,6 +2228,337 @@
       ]
     },
     {
+      "id": "dominicana-ley-172-13",
+      "version": 1,
+      "versionDate": "2026-12-02",
+      "region": "caribbean",
+      "country": "DO",
+      "name": {
+        "en": "Dominican Republic — Ley 172-13 on Personal Data Protection",
+        "pt-BR": "República Dominicana — Ley 172-13 de Proteção de Dados Pessoais",
+        "es": "República Dominicana — Ley 172-13 sobre Protección de Datos de Carácter Personal"
+      },
+      "summary": {
+        "en": "Discovers and masks Dominican personal data under Law 172-13 on the protection of personal data, which binds public and private databases and excuses consent when a dissociation procedure is applied (art. 27.9): direct identifiers (cédula with a valid Luhn digit and RNC with a valid check digit, passport, names, contact, address, accounts, plates), quasi-identifiers (birth date, municipio, postal code), the sensitive and specially protected data of article 6 — racial and ethnic origin, political opinions and party membership, religious, philosophical and moral convictions, trade-union membership, sexual life and orientation —, the moral and emotional traits and affective life of article 66, migratory status, health, biometric and genetic data, financial data — credit history and the account balances and movements the credit bureaus may not hold — and criminal records.",
+        "pt-BR": "Descobre e mascara dados pessoais dominicanos segundo a Ley 172-13 de proteção de dados pessoais, que vincula bases públicas e privadas e dispensa o consentimento quando se aplica um procedimento de dissociação (art. 27.9): identificadores diretos (cédula com dígito Luhn válido e RNC com dígito verificador válido, passaporte, nomes, contato, endereço, contas, placas), quase-identificadores (data de nascimento, município, código postal), os dados sensíveis e especialmente protegidos do artigo 6 — origem racial e étnica, opiniões políticas e filiação partidária, convicções religiosas, filosóficas e morais, filiação sindical, vida e orientação sexual —, as características morais e emocionais e a vida afetiva do artigo 66, a condição migratória, dados de saúde, biométricos e genéticos, dados financeiros — histórico de crédito e os saldos e movimentos de conta que os birôs de crédito não podem ter — e antecedentes criminais.",
+        "es": "Descubre y enmascara datos personales dominicanos según la Ley 172-13 sobre protección de datos de carácter personal, que obliga a las bases de datos públicas y privadas y exime del consentimiento cuando se aplica un procedimiento de disociación (art. 27.9): identificadores directos (cédula con dígito Luhn válido y RNC con dígito verificador válido, pasaporte, nombres, contacto, dirección, cuentas, placas), cuasi-identificadores (fecha de nacimiento, municipio, código postal), los datos sensibles y especialmente protegidos del artículo 6 — origen racial y étnico, opiniones políticas y afiliación partidaria, convicciones religiosas, filosóficas y morales, afiliación sindical, vida y orientación sexual —, las características morales y emocionales y la vida afectiva del artículo 66, la condición migratoria, datos de salud, biométricos y genéticos, datos financieros — historial crediticio y los saldos y movimientos de cuentas que las SIC no pueden tener — y antecedentes penales."
+      },
+      "profileSet": {
+        "name": "DO - Ley 172-13 - v1"
+      },
+      "packs": {
+        "essential": {
+          "classifiers": 25,
+          "domains": 12,
+          "algorithms": 25,
+          "files": 5
+        },
+        "extended": {
+          "classifiers": 149,
+          "domains": 88,
+          "algorithms": 116,
+          "files": 54
+        }
+      },
+      "docs": [
+        "en",
+        "pt-BR",
+        "es"
+      ],
+      "files": [
+        {
+          "path": "preset.json",
+          "size": 253570,
+          "sha256": "43439a30b844a1812f2ddeb5674f2f51cbc315fb3f0b90c5b1514580c7d79353"
+        },
+        {
+          "path": "files/do-antecedentes.txt",
+          "size": 102,
+          "sha256": "6e4fd337695373e8b48d89eb31268816a908b5ecf7b5c3ec6c079374890d5247"
+        },
+        {
+          "path": "files/do-apellidos.txt",
+          "size": 1857,
+          "sha256": "aafa0d50eac3b8816c8e981b2a2f8974a7c8986ff482a010e295aa7e1df227e8"
+        },
+        {
+          "path": "files/do-aptitud-laboral.txt",
+          "size": 46,
+          "sha256": "c35f2f023b6f229dbb1be83ebe8698213834666f6ea231d93f107cacd24a3e2b"
+        },
+        {
+          "path": "files/do-bandera-0-1.txt",
+          "size": 4,
+          "sha256": "82c1315e6c757f33c4a77ca58b2a184f5a88614470c05ec77f3d28918db6b8ae"
+        },
+        {
+          "path": "files/do-bandera-s-n.txt",
+          "size": 4,
+          "sha256": "d0c22940b5d49337d06a897f493999eab668b2b3a612b32c3dc1b7a2f604db44"
+        },
+        {
+          "path": "files/do-bandera-si-no.txt",
+          "size": 7,
+          "sha256": "680b6bba95104cd8828c149f807e802e46b5e901b76a5c978a38be9937954ee8"
+        },
+        {
+          "path": "files/do-bandera-true-false.txt",
+          "size": 11,
+          "sha256": "acb2b288b9f028830645d94e3a4417e5ffc574a024576d6f69b53d989e9d93ea"
+        },
+        {
+          "path": "files/do-bandera-y-n.txt",
+          "size": 4,
+          "sha256": "7219139db5d0eade64eca01345f930605cf6343eab9ab284ea0f67619c3762c7"
+        },
+        {
+          "path": "files/do-bandera-yes-no.txt",
+          "size": 7,
+          "sha256": "c0ad16096fbde1a1d8a06dc33088e1430035c91a772a6e275093bf9d98909dc9"
+        },
+        {
+          "path": "files/do-centros-educativos.txt",
+          "size": 364,
+          "sha256": "d2ce0600e3d2032c335d1ed239fcebd30be8d7d83c6ffaadd9c573ddecf5a251"
+        },
+        {
+          "path": "files/do-cie10-decimal.txt",
+          "size": 198,
+          "sha256": "ecf178afbf15af42861efa0b508e2d70a1de3fc200ebefcd219b941005883177"
+        },
+        {
+          "path": "files/do-cie10.txt",
+          "size": 148,
+          "sha256": "82fe9be8b3990ddd0bd1902047d4fbc56180683ba4784eda027f45bbbd7d01fe"
+        },
+        {
+          "path": "files/do-cobertura-salud.txt",
+          "size": 105,
+          "sha256": "4b54adae6159afc684fe38295d7f1500adebe903a943f8e33033ae6624d4b7c5"
+        },
+        {
+          "path": "files/do-codigos-municipio-generalizados.txt",
+          "size": 972,
+          "sha256": "4bb630a6606585f4ee652f457c334bcd8f6a577aef49645ecfd68e2ea4ac207f"
+        },
+        {
+          "path": "files/do-condiciones-migratorias.txt",
+          "size": 101,
+          "sha256": "7c30c00b8c7ffa776426f89c3ce0035a3a6821cf1e3f3424fcb56b971ee7ebb1"
+        },
+        {
+          "path": "files/do-detectar-apellidos.txt",
+          "size": 2286,
+          "sha256": "419b2407a0c8843c02d7e42dde9dd829f12c7423fb7d8638dde9e6eede12d7ee"
+        },
+        {
+          "path": "files/do-detectar-nombres.txt",
+          "size": 1910,
+          "sha256": "657008af6cdcb61826ed7fab5918a0a41f84123e3f3d4f33ac798560d83d433e"
+        },
+        {
+          "path": "files/do-detectar-sexo-letra.txt",
+          "size": 6,
+          "sha256": "0ace5063e3be4dd5bcffb31b4d99b3f18a4ec8fc9cb1406ff72bf4b6a8a7be84"
+        },
+        {
+          "path": "files/do-detectar-sexo.txt",
+          "size": 44,
+          "sha256": "9ddf77f3d8a7960ab7ae56895c64d9a30888b4ce6d6727fae0306d069bc61609"
+        },
+        {
+          "path": "files/do-diagnosticos.txt",
+          "size": 537,
+          "sha256": "0fc8f00100da3fc4a5974bb177920ea628ee089f6de15c3dc06ad493bf0b7098"
+        },
+        {
+          "path": "files/do-direcciones.txt",
+          "size": 180882,
+          "sha256": "9818b5413c68d97965bec2f52b5388c7b7191a447341deee0122c2598288c2ee"
+        },
+        {
+          "path": "files/do-discapacidades.txt",
+          "size": 88,
+          "sha256": "7102b67ea9dc4c5d0dd69e3d0f1a661911651aa0b1a1f4e1de21aed3ceee5353"
+        },
+        {
+          "path": "files/do-distrito-municipal.txt",
+          "size": 19,
+          "sha256": "1bac57dd3e244b999fc71f63f5574dbeaad3faf437ff28a2e3d0316f0408b69c"
+        },
+        {
+          "path": "files/do-empleadores.txt",
+          "size": 713,
+          "sha256": "44077825b4eadd22151bab854d3b2c53b2b3a81496c96e07c1c5cb31f6845ca2"
+        },
+        {
+          "path": "files/do-escolaridad-codigos.txt",
+          "size": 16,
+          "sha256": "fa39f85dc698e8c03824b0af3de7bc534da1cdf3905d1e8a585352854f5a7767"
+        },
+        {
+          "path": "files/do-escolaridad.txt",
+          "size": 91,
+          "sha256": "127eb0a1bf3f2e99a2d3cd48c4cadf64192c8a4a4818cfcf8837009b029ff955"
+        },
+        {
+          "path": "files/do-estado-civil-codigos.txt",
+          "size": 12,
+          "sha256": "c5d161527c5f9d09a2ed9cd76c4063481472f14da4dda40d19468bbfab4421a7"
+        },
+        {
+          "path": "files/do-estado-civil.txt",
+          "size": 64,
+          "sha256": "4563d750973950c94d8ca8042ea1c365624a020c29f595d87ae3a9de7237b715"
+        },
+        {
+          "path": "files/do-estados-credito.txt",
+          "size": 159,
+          "sha256": "6945edff6ed3d18213bbe58ca1b6a8cb4f1d2a0d9caa93e65aa2dd1c322df5f3"
+        },
+        {
+          "path": "files/do-identidades-genero.txt",
+          "size": 106,
+          "sha256": "54b1ce8bd8b2cd9f655b3c256f6e04e6e52918371f68f828ea90502a8b26530c"
+        },
+        {
+          "path": "files/do-ideologias-politicas.txt",
+          "size": 91,
+          "sha256": "1229229a163631429d6a1daa961946dc4b0a33ffe1a847bd7917fd263f383ace"
+        },
+        {
+          "path": "files/do-medicamentos.txt",
+          "size": 284,
+          "sha256": "2b49c6da3f9bd260aa1f9d7efa09da6d704eb4bcb6366feed3dbf4208a1b1adc"
+        },
+        {
+          "path": "files/do-municipios-generalizados.txt",
+          "size": 55546,
+          "sha256": "aa738e6c588b57446d0e018062b625fb19806a384bfa69f215b14140b6bc9651"
+        },
+        {
+          "path": "files/do-nacionalidades.txt",
+          "size": 124,
+          "sha256": "0bf3e89dba1d3c5dca49c6de4b9c24b92e5dbd06405a0d5ef020b66e975bb799"
+        },
+        {
+          "path": "files/do-nombres.txt",
+          "size": 1684,
+          "sha256": "a60ee5781b534c20a09218157591d49d02ad0ac0f7481152304a215679d40bd7"
+        },
+        {
+          "path": "files/do-ocupaciones.txt",
+          "size": 409,
+          "sha256": "2c55a37afbf9eabcb7542559b8db2e165f3909ffbff7a1f881b69ae88884da2c"
+        },
+        {
+          "path": "files/do-orientaciones-sexuales.txt",
+          "size": 80,
+          "sha256": "585aaf380ba44e6aba1def125e06b2bdbf973a7502dfce6e77d2554f95bdd1f3"
+        },
+        {
+          "path": "files/do-origenes-etnicos-codigos.txt",
+          "size": 16,
+          "sha256": "fa39f85dc698e8c03824b0af3de7bc534da1cdf3905d1e8a585352854f5a7767"
+        },
+        {
+          "path": "files/do-origenes-etnicos.txt",
+          "size": 70,
+          "sha256": "5913f6005a95bd757af94545a6aed279ab4e7ec5e26a931f375b33db584ecbaa"
+        },
+        {
+          "path": "files/do-partidos.txt",
+          "size": 347,
+          "sha256": "3643908d8e5250ba5ca36bc3e200d3e8e10b30e5f92957a68e09ff07078323ee"
+        },
+        {
+          "path": "files/do-procedimientos.txt",
+          "size": 184,
+          "sha256": "057157ce71974ea18f81440386a4e62ed0afb8aae744d1e4f645bc32ef0c3a0f"
+        },
+        {
+          "path": "files/do-programas-sociales.txt",
+          "size": 98,
+          "sha256": "ad4ce14111d423fd990003617b8bb9eb6ac9455ba1be089f7ac9117ac397ec35"
+        },
+        {
+          "path": "files/do-religiones.txt",
+          "size": 170,
+          "sha256": "46f823b46d121cc30239dac1f6a760fa183e5e64783c2756d3c1f514c0324b1a"
+        },
+        {
+          "path": "files/do-sectores.txt",
+          "size": 1111,
+          "sha256": "8d8f338332ff26ce121cf7fff786b69228c158e1994afec97391f6dad449e5f5"
+        },
+        {
+          "path": "files/do-sexo-1-2.txt",
+          "size": 4,
+          "sha256": "a6e2b7a040683432de03a18fd8a1939a2fdf82585b364bfc874bdd4095c4cae1"
+        },
+        {
+          "path": "files/do-sexo-f-m.txt",
+          "size": 4,
+          "sha256": "e4b45da6fe1dc80b451f36d47db88ec674acc85ccd94f710db905a0aa75b53ca"
+        },
+        {
+          "path": "files/do-sexo-female-male.txt",
+          "size": 12,
+          "sha256": "b1af6d08590ec9a160c7a044d6aa38e1f03d6bfd3e684596b00db46d66b43995"
+        },
+        {
+          "path": "files/do-sexo-femenino-masculino.txt",
+          "size": 19,
+          "sha256": "47f4dc8d812996f8ccb4ededb3e54212b40cb7654390fcf9967fe4a3dcd9c2d4"
+        },
+        {
+          "path": "files/do-sexo-h-m.txt",
+          "size": 4,
+          "sha256": "e2f3e782222c6cbb8ab6f7dd39d73fa2d6cc8f4d6af13be513e89a10d5245558"
+        },
+        {
+          "path": "files/do-sexo-mujer-hombre.txt",
+          "size": 13,
+          "sha256": "10b8b3b46f0db002d39e4ad9d0807338e26205530e16820f9c7550d1460a381b"
+        },
+        {
+          "path": "files/do-sin-informacion.txt",
+          "size": 17,
+          "sha256": "7e60eac29067ecca0cca48665f998ee9c4d5f37da8474709d6f09b701d48a874"
+        },
+        {
+          "path": "files/do-tenencia-vivienda.txt",
+          "size": 76,
+          "sha256": "8d4f0a3880b0452ea8fa4d452852f80f298bb6450bd7ac7a66a585dca4bdeb4c"
+        },
+        {
+          "path": "files/do-texto-nombres.txt",
+          "size": 8232,
+          "sha256": "79392e7a73d8508518039d0fbe9646251aae14c7dd7ac26f378a0d865444ba8a"
+        },
+        {
+          "path": "files/do-zona-rural.txt",
+          "size": 11,
+          "sha256": "948522ac126eee7b8d26ede9091f9cf7e1b30935a7f526ade3bf828d94dcde81"
+        },
+        {
+          "path": "doc.en.pdf",
+          "size": 6018050,
+          "sha256": "648f4b09659d71dc16a5179a2da5c88cc9de27f043420041b01ba2dce7881a62"
+        },
+        {
+          "path": "doc.pt-BR.pdf",
+          "size": 6050879,
+          "sha256": "cc9fd29368ab6a73deaea2c4701e122da78c62ac3f09ce715c23b114304e2b22"
+        },
+        {
+          "path": "doc.es.pdf",
+          "size": 6050290,
+          "sha256": "56f09b61a39dbeddea8f66c6fe372168bd7cce2c0448d475552e3addeb696828"
+        }
+      ]
+    },
+    {
       "id": "ecuador-lopdp",
       "version": 3,
       "versionDate": "2026-10-12",
@@ -2901,6 +3232,337 @@
           "path": "doc.es.pdf",
           "size": 5570988,
           "sha256": "4b3620abc56876ec5894a2049f21f542ed930f807822e6a934135b5b2351aa68"
+        }
+      ]
+    },
+    {
+      "id": "guatemala-decreto-57-2008",
+      "version": 1,
+      "versionDate": "2026-12-02",
+      "region": "central-america",
+      "country": "GT",
+      "name": {
+        "en": "Guatemala — Ley de Acceso a la Información Pública (Decreto 57-2008)",
+        "pt-BR": "Guatemala — Ley de Acceso a la Información Pública (Decreto 57-2008)",
+        "es": "Guatemala — Ley de Acceso a la Información Pública (Decreto 57-2008)"
+      },
+      "summary": {
+        "en": "Discovers and masks Guatemalan personal data. Guatemala has no general data protection law; the set follows the nearest rule in force, the Access to Public Information Law (Decree 57-2008), whose article 9 defines personal and sensitive data, with the Constitution (arts. 24 and 31) and the computer crimes of the Penal Code: direct identifiers (CUI and NIT with a valid check digit, passport, names, contact, address, accounts, plates), quasi-identifiers (birth date, municipio, postal code), the sensitive data of article 9.2 — physical and moral characteristics, personal habits, ethnic origin and linguistic community, political opinions and party membership, religious beliefs, sexual preference and life, moral and family situation —, health, biometric and genetic data, financial and tax data and criminal records.",
+        "pt-BR": "Descobre e mascara dados pessoais guatemaltecos. A Guatemala não tem lei geral de proteção de dados; o set segue a norma vigente mais próxima, a Ley de Acceso a la Información Pública (Decreto 57-2008), cujo artigo 9 define dados pessoais e sensíveis, com a Constituição (arts. 24 e 31) e os crimes informáticos do Código Penal: identificadores diretos (CUI e NIT com dígito verificador válido, passaporte, nomes, contato, endereço, contas, placas), quase-identificadores (data de nascimento, município, código postal), os dados sensíveis do artigo 9.2 — características físicas e morais, hábitos pessoais, origem étnica e comunidade linguística, opiniões políticas e filiação partidária, crenças religiosas, preferência e vida sexual, situação moral e familiar —, dados de saúde, biométricos e genéticos, dados financeiros e tributários e antecedentes criminais.",
+        "es": "Descubre y enmascara datos personales guatemaltecos. Guatemala no tiene una ley general de protección de datos; el set sigue la norma vigente más cercana, la Ley de Acceso a la Información Pública (Decreto 57-2008), cuyo artículo 9 define los datos personales y sensibles, junto con la Constitución (arts. 24 y 31) y los delitos informáticos del Código Penal: identificadores directos (CUI y NIT con dígito verificador válido, pasaporte, nombres, contacto, dirección, cuentas, placas), cuasi-identificadores (fecha de nacimiento, municipio, código postal), los datos sensibles del artículo 9.2 — características físicas y morales, hábitos personales, origen étnico y comunidad lingüística, opiniones políticas y afiliación partidaria, creencias religiosas, preferencia y vida sexual, situación moral y familiar —, datos de salud, biométricos y genéticos, datos financieros y tributarios y antecedentes penales."
+      },
+      "profileSet": {
+        "name": "GT - Decreto 57-2008 - v1"
+      },
+      "packs": {
+        "essential": {
+          "classifiers": 25,
+          "domains": 12,
+          "algorithms": 60,
+          "files": 6
+        },
+        "extended": {
+          "classifiers": 149,
+          "domains": 88,
+          "algorithms": 150,
+          "files": 54
+        }
+      },
+      "docs": [
+        "en",
+        "pt-BR",
+        "es"
+      ],
+      "files": [
+        {
+          "path": "preset.json",
+          "size": 288395,
+          "sha256": "bdd3ea4195fb77b1a8f3d4c4152f0e5c3c2f343bdb27b4b88ee94ab7a8d0729b"
+        },
+        {
+          "path": "files/gt-antecedentes.txt",
+          "size": 105,
+          "sha256": "e8722e68ef076acb19ebe799c10afdadc1020b38b67fb77d0704bd43c2cef1c4"
+        },
+        {
+          "path": "files/gt-apellidos.txt",
+          "size": 1886,
+          "sha256": "e5f03e35ae142e4bb6cf32ad400d0ec41c645a6dd843393c2e37b89fdd3def4b"
+        },
+        {
+          "path": "files/gt-aptitud-laboral.txt",
+          "size": 46,
+          "sha256": "c35f2f023b6f229dbb1be83ebe8698213834666f6ea231d93f107cacd24a3e2b"
+        },
+        {
+          "path": "files/gt-area-rural.txt",
+          "size": 12,
+          "sha256": "c9496ceab51509c765a1904a04a34206839891f2f8cc70cba23114ae51c2faaf"
+        },
+        {
+          "path": "files/gt-bandera-0-1.txt",
+          "size": 4,
+          "sha256": "82c1315e6c757f33c4a77ca58b2a184f5a88614470c05ec77f3d28918db6b8ae"
+        },
+        {
+          "path": "files/gt-bandera-s-n.txt",
+          "size": 4,
+          "sha256": "d0c22940b5d49337d06a897f493999eab668b2b3a612b32c3dc1b7a2f604db44"
+        },
+        {
+          "path": "files/gt-bandera-si-no.txt",
+          "size": 7,
+          "sha256": "680b6bba95104cd8828c149f807e802e46b5e901b76a5c978a38be9937954ee8"
+        },
+        {
+          "path": "files/gt-bandera-true-false.txt",
+          "size": 11,
+          "sha256": "acb2b288b9f028830645d94e3a4417e5ffc574a024576d6f69b53d989e9d93ea"
+        },
+        {
+          "path": "files/gt-bandera-y-n.txt",
+          "size": 4,
+          "sha256": "7219139db5d0eade64eca01345f930605cf6343eab9ab284ea0f67619c3762c7"
+        },
+        {
+          "path": "files/gt-bandera-yes-no.txt",
+          "size": 7,
+          "sha256": "c0ad16096fbde1a1d8a06dc33088e1430035c91a772a6e275093bf9d98909dc9"
+        },
+        {
+          "path": "files/gt-centros-educativos.txt",
+          "size": 409,
+          "sha256": "8559fb30b42f558bcea9319b4b233e0abe42fcd690501a3564ca2494ba388d34"
+        },
+        {
+          "path": "files/gt-cie10-decimal.txt",
+          "size": 198,
+          "sha256": "ecf178afbf15af42861efa0b508e2d70a1de3fc200ebefcd219b941005883177"
+        },
+        {
+          "path": "files/gt-cie10.txt",
+          "size": 148,
+          "sha256": "82fe9be8b3990ddd0bd1902047d4fbc56180683ba4784eda027f45bbbd7d01fe"
+        },
+        {
+          "path": "files/gt-cobertura-salud.txt",
+          "size": 102,
+          "sha256": "124d39dcbca13d7e6055eceafa60e3f43a930f2799e0a58b170df9feb38cc293"
+        },
+        {
+          "path": "files/gt-codigos-municipio-generalizados.txt",
+          "size": 1314,
+          "sha256": "c23913e870658bd5e298b2701c1a15c19abcc490936ea7e2c992e39d40295184"
+        },
+        {
+          "path": "files/gt-colonias.txt",
+          "size": 1667,
+          "sha256": "04f2d19889f74f71ac8840d7b4f70924d70afe7c7d7fbc02ca980eeda8423f32"
+        },
+        {
+          "path": "files/gt-comunidades-linguisticas.txt",
+          "size": 86,
+          "sha256": "180c2822208fded39193d0a182263b4d819b23cd378d83644c854d1113dec029"
+        },
+        {
+          "path": "files/gt-detectar-apellidos.txt",
+          "size": 2221,
+          "sha256": "fb64ba576715de540b55a942e0029d76d92a6adb2b7df01110415d3a9029fccc"
+        },
+        {
+          "path": "files/gt-detectar-escolaridad.txt",
+          "size": 294,
+          "sha256": "1b78f13eed89f46d7e3d10f2a568a30bea8ba3f7d07d7d4176cc30185c62ed87"
+        },
+        {
+          "path": "files/gt-detectar-nombres.txt",
+          "size": 2052,
+          "sha256": "bfd59473c1d3979b70dc89e69d9e0ae957b9449e7bd872a1685190237674f9f3"
+        },
+        {
+          "path": "files/gt-detectar-sexo-letra.txt",
+          "size": 6,
+          "sha256": "0ace5063e3be4dd5bcffb31b4d99b3f18a4ec8fc9cb1406ff72bf4b6a8a7be84"
+        },
+        {
+          "path": "files/gt-detectar-sexo.txt",
+          "size": 44,
+          "sha256": "9ddf77f3d8a7960ab7ae56895c64d9a30888b4ce6d6727fae0306d069bc61609"
+        },
+        {
+          "path": "files/gt-diagnosticos.txt",
+          "size": 537,
+          "sha256": "0fc8f00100da3fc4a5974bb177920ea628ee089f6de15c3dc06ad493bf0b7098"
+        },
+        {
+          "path": "files/gt-direcciones.txt",
+          "size": 118941,
+          "sha256": "92376a146430764232c8afffd81cf716b9570529aa434c4a53b3ddb2f4d7b29e"
+        },
+        {
+          "path": "files/gt-discapacidades.txt",
+          "size": 88,
+          "sha256": "7102b67ea9dc4c5d0dd69e3d0f1a661911651aa0b1a1f4e1de21aed3ceee5353"
+        },
+        {
+          "path": "files/gt-empleadores.txt",
+          "size": 732,
+          "sha256": "9b36e683383c06d1e2de99d5f1fd56814739ec775b08586836adcd5fbd77a2d0"
+        },
+        {
+          "path": "files/gt-escolaridad-codigos.txt",
+          "size": 18,
+          "sha256": "90cdaf13f564e4d2e76706f84226a554a2bbdb2542c2e48764d16bffd17bb38a"
+        },
+        {
+          "path": "files/gt-escolaridad.txt",
+          "size": 93,
+          "sha256": "8cb4a75910836715f304f42a72b5a9cd49ca5f4d77ced5aecaadc64ad7d3477e"
+        },
+        {
+          "path": "files/gt-estado-civil-codigos.txt",
+          "size": 12,
+          "sha256": "c5d161527c5f9d09a2ed9cd76c4063481472f14da4dda40d19468bbfab4421a7"
+        },
+        {
+          "path": "files/gt-estado-civil.txt",
+          "size": 59,
+          "sha256": "239af392cebb1e2df151f7aa8f1b76887e74133f4f52df71c971405dd4cf50af"
+        },
+        {
+          "path": "files/gt-estados-credito.txt",
+          "size": 176,
+          "sha256": "7d4ce8959e589dd770793cc1cdcdbfd3369d6367edc26824e7b9c77e17d3f020"
+        },
+        {
+          "path": "files/gt-identidades-genero.txt",
+          "size": 106,
+          "sha256": "54b1ce8bd8b2cd9f655b3c256f6e04e6e52918371f68f828ea90502a8b26530c"
+        },
+        {
+          "path": "files/gt-ideologias-politicas.txt",
+          "size": 91,
+          "sha256": "1229229a163631429d6a1daa961946dc4b0a33ffe1a847bd7917fd263f383ace"
+        },
+        {
+          "path": "files/gt-medicamentos.txt",
+          "size": 284,
+          "sha256": "2b49c6da3f9bd260aa1f9d7efa09da6d704eb4bcb6366feed3dbf4208a1b1adc"
+        },
+        {
+          "path": "files/gt-municipios-generalizados.txt",
+          "size": 99254,
+          "sha256": "8d83a21f3940219c5cf71c4c20f514f4071fda66ab410ecf7ec3a2afc92014a6"
+        },
+        {
+          "path": "files/gt-nacionalidades.txt",
+          "size": 146,
+          "sha256": "56102f9655805022c83fae6e705cffe04b0bac3c4e3417ced19d6da7ce98d6f5"
+        },
+        {
+          "path": "files/gt-nombres.txt",
+          "size": 1797,
+          "sha256": "fdb0839c0f5dc39af0621baa74fc6a54df462b70908c2f8894a6a16e5401a797"
+        },
+        {
+          "path": "files/gt-ocupaciones.txt",
+          "size": 420,
+          "sha256": "64af549eea8454df80fbd22c2fd7b81db4606aa7d32f0b82f4b2629a24dab4a7"
+        },
+        {
+          "path": "files/gt-orientaciones-sexuales.txt",
+          "size": 80,
+          "sha256": "585aaf380ba44e6aba1def125e06b2bdbf973a7502dfce6e77d2554f95bdd1f3"
+        },
+        {
+          "path": "files/gt-partidos.txt",
+          "size": 181,
+          "sha256": "7d915d0d139fac846ae2ff6a134d03b1b237c1e1bcf4035f43b120404dba73b7"
+        },
+        {
+          "path": "files/gt-procedimientos.txt",
+          "size": 196,
+          "sha256": "15b24a19f740d6f74d811a156a1eff5ae75d99cb512b44e70a4e05c8fd7cb78a"
+        },
+        {
+          "path": "files/gt-programas-sociales.txt",
+          "size": 109,
+          "sha256": "0daa89bd5b9689d93e23e827875bfb4138ac614bf84ce383b456000fe1c6c469"
+        },
+        {
+          "path": "files/gt-pueblos-codigos.txt",
+          "size": 12,
+          "sha256": "c5d161527c5f9d09a2ed9cd76c4063481472f14da4dda40d19468bbfab4421a7"
+        },
+        {
+          "path": "files/gt-pueblos.txt",
+          "size": 79,
+          "sha256": "a7d20d055d567c5dbf56291409a5820c6d9699f51048bbec04a014f1b9fd6a58"
+        },
+        {
+          "path": "files/gt-religiones.txt",
+          "size": 160,
+          "sha256": "1f8beb277b434c4431b6a87a8bbbb9167cd1ba7f4f0c7c76b5e1c7dcda8a108c"
+        },
+        {
+          "path": "files/gt-sexo-1-2.txt",
+          "size": 4,
+          "sha256": "a6e2b7a040683432de03a18fd8a1939a2fdf82585b364bfc874bdd4095c4cae1"
+        },
+        {
+          "path": "files/gt-sexo-f-m.txt",
+          "size": 4,
+          "sha256": "e4b45da6fe1dc80b451f36d47db88ec674acc85ccd94f710db905a0aa75b53ca"
+        },
+        {
+          "path": "files/gt-sexo-female-male.txt",
+          "size": 12,
+          "sha256": "b1af6d08590ec9a160c7a044d6aa38e1f03d6bfd3e684596b00db46d66b43995"
+        },
+        {
+          "path": "files/gt-sexo-femenino-masculino.txt",
+          "size": 19,
+          "sha256": "47f4dc8d812996f8ccb4ededb3e54212b40cb7654390fcf9967fe4a3dcd9c2d4"
+        },
+        {
+          "path": "files/gt-sexo-h-m.txt",
+          "size": 4,
+          "sha256": "e2f3e782222c6cbb8ab6f7dd39d73fa2d6cc8f4d6af13be513e89a10d5245558"
+        },
+        {
+          "path": "files/gt-sexo-mujer-hombre.txt",
+          "size": 13,
+          "sha256": "10b8b3b46f0db002d39e4ad9d0807338e26205530e16820f9c7550d1460a381b"
+        },
+        {
+          "path": "files/gt-sin-informacion.txt",
+          "size": 17,
+          "sha256": "7e60eac29067ecca0cca48665f998ee9c4d5f37da8474709d6f09b701d48a874"
+        },
+        {
+          "path": "files/gt-tenencia-vivienda.txt",
+          "size": 94,
+          "sha256": "8431b08f1bf783cffa396c8f6a9d4e21ca8f6f3797148e4478c1e2f3b6723bef"
+        },
+        {
+          "path": "files/gt-texto-nombres.txt",
+          "size": 8466,
+          "sha256": "96360dd839b3b1d86c40d3c5d29fcf3eef0a44d8faad1c19f9e4cd32b13c9a3b"
+        },
+        {
+          "path": "doc.en.pdf",
+          "size": 7656288,
+          "sha256": "f21301fbff53ce807f6d5d62a4fdda2839d80d5fd2c76fd8ac133bae56178f54"
+        },
+        {
+          "path": "doc.pt-BR.pdf",
+          "size": 7688804,
+          "sha256": "291e85fe995bb9102f9a57b3a954f7653cb655b606bfd78503f45937dd767092"
+        },
+        {
+          "path": "doc.es.pdf",
+          "size": 7692280,
+          "sha256": "d7bc25ca780e8f47d0dc712a40ab0090b3b30ab8d6729a5499afff7ab26b9662"
         }
       ]
     },
